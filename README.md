@@ -1,7 +1,7 @@
-# Tokamak macOS Recovery VMDK Maker
+# WinMaster macOS Recovery VMDK Maker
 
 ## Introduction
-This is port of the Tokamak utilities for VMware Fusion adapted to run on Linux and Windows. 
+This is port of the WinMaster utilities for VMware Fusion adapted to run on Linux and Windows. 
 It is designed to download the recovery image for macOS from Apple's servers and create a bootable 
 VMDK file that can be used to start an Internet installtion of macOS.
 
@@ -45,15 +45,15 @@ Windows binaries are shipped as part of the zip file and so no additional downlo
 3. Run the tool: `python3 recovery_vmdk.py`
 4. The menu will be displayed and just select the macOS version you want using the number on the menu.
 ```
-Tokamak macOS Recovery VMDK Maker
+WinMaster macOS Recovery VMDK Maker
 =================================
-(c) David Parsons 2022
+WinOne
 
 Create a VMware VMDK Recovery Image
-1. Catalina
-2. Big Sur
-3. Monterey
-4. Ventura
+1. Ventura
+2. Sonoma
+3. Sequoia
+4. Tahoe
 Input menu number: 
 ```
 The tool will  download the BaseSystem.dmg for the macOS version you selected and convert it to a VMDK.
